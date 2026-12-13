@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+map.json
+
+.DS_Store
+.env
+.idea/
+.vscode/

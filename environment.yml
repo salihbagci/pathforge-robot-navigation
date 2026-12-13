@@ -1,0 +1,6 @@
+name: pathforge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - pygame==2.6.1

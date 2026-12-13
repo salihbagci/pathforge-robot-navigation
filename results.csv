@@ -1,0 +1,7 @@
+method,steps,nodes,median_ms
+A*,82,501,1.121
+Dijkstra,82,669,0.966
+BFS,82,669,0.838
+DFS,346,392,0.612
+RRT,82,332,7.199
+D* Lite,82,630,5.606
