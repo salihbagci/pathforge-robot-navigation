@@ -27,3 +27,6 @@ Run python -m unittest -v and python benchmark.py. The CSV records medians of 21
 
 ## Architecture
 app.py handles events and rendering. simulation.py coordinates movement and reservations. planner.py contains search algorithms and D* Lite state. Tests use fixed seeds and compare repaired routes with BFS. Bundled DejaVu fonts are covered by FONT-LICENSE.txt.
+
+## Multi-map benchmark
+Run `python benchmark_maps.py` for 20 deterministic grid layouts (four obstacle densities, five seeds), six planners and five timing repeats per planner/map pair. The generated `benchmark_maps_latest.csv` records reachability, success, path length, BFS baseline length, visited nodes and median timing. It is a cold-search experiment, not a benchmark of incremental D* Lite repairs. No new timing results are claimed until executed.
